@@ -444,7 +444,7 @@
             "open_issues": 0,
             "owner": "McGregorWwww",
             "repo": "UCTransNet",
-            "stars": 438,
+            "stars": 439,
             "topics": [
               "deep-learning",
               "pytorch",
@@ -487,7 +487,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:09:41.174Z",
+    "last_updated": "2026-12-01T09:31:59.746Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome UNet with Transformer",
